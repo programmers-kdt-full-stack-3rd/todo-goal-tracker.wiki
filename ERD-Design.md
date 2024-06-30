@@ -1,20 +1,31 @@
 # `ERD 설계`
 
+> https://dbdiagram.io/
+
+<img width="837" alt="image" src="https://github.com/programmers-kdt-full-stack-3rd/todo-goal-tracker/assets/42997924/2d2d9529-44cb-4b38-aa2f-e18934c6ce71">
+
+
 ```plaintext
-[User]
-- id: number (PK)
-- username: string
-- password: string
+Table users {
+  id integer [primary key]
+  username varchar
+  password varchar
+}
 
-[Category]
-- id: number (PK)
-- name: string
-- userId: number (FK, references User.id)
+Table categories {
+  id integer [primary key]
+  name varchar
+  user_id integer
+}
 
-[Todo]
-- id: number (PK)
-- title: string
-- description: string
-- completed: boolean
-- categoryId: number (FK, references Category.id)
+Table todos {
+  id integer [primary key]
+  title varchar
+  description varchar
+  completed boolean
+  category_id integer
+}
+
+Ref: categories.user_id > users.id // many-to-one
+Ref: todos.category_id > categories.id // many-to-one
 ```
