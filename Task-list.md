@@ -2,7 +2,7 @@
 
 #### 1. 회원가입 및 로그인
 
-1. **회원가입 API 구현** (#1)
+1. **회원가입 API 구현** ([#1](https://github.com/programmers-kdt-full-stack-3rd/todo-goal-tracker/issues/1))
    - `POST /api/register` 엔드포인트 생성
    - 요청 바디 유효성 검사
    - 비밀번호 해싱 처리
